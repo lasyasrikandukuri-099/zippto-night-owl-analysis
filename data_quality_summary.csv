@@ -1,0 +1,11 @@
+check,count,treatment
+Raw order rows,340249,"340,249 rows loaded"
+Duplicate order rows removed,3702,One row retained per order_id; app preferred when paired
+UTC timestamp rows converted to IST,102224,UTC suffix Z converted; naive timestamps treated as IST
+City values requiring normalization,102359,Case/whitespace and aliases mapped to four canonical cities
+Raw test rows,917,Removed from analytical delivered-order set
+Deduplicated test rows,900,900 remain after deduplication
+Refund rows after deduplication,10005,Negative GMV rows linked by base order_id
+Cancelled rows after deduplication,8691,Excluded from delivered-order analysis
+Delivered rows after deduplication,317851,Before test-order removal
+Final clean delivered orders,316981,"Delivered, non-test, deduplicated, canonical city, IST timestamp"
