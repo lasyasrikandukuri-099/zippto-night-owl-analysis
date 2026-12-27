@@ -5,8 +5,8 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "dashboard_data"
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT
 
 st.set_page_config(page_title="Zippto Night Owl | Analytics", page_icon="🦉", layout="wide")
 
